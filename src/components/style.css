@@ -1,0 +1,210 @@
+/* Overall */
+@import url(https://fonts.googleapis.com/css2?family=Heebo:wght@100;200;300;400;500;600;800;900&display=swap);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Heebo', sans-serif;
+}
+
+
+/* NAVBAR JS */
+
+nav{
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: right;
+}
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: right;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+
+/* INTRO JS */
+
+.intro-section{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 150px;
+}
+
+.intro1{
+    width: 510px;
+    text-align: start;
+    color: #21243D;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+
+}
+
+.intro1 h1{
+    font-weight: 700;
+    font-size: 44px;
+}
+
+.intro-btn{
+    width: 210px;
+    height: 50px;
+    text-align: center;
+    color: white;
+    background-color: #FF6464;
+    padding-top: 10px;
+    border-radius: 2px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.intro-section img{
+    width: 250px;
+}
+
+
+/* POSTS JS */
+
+.posts-section{
+    width: 100%;
+    height: 430px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    background-color: #EDF7FA;
+    margin-top: 120px;
+    padding-bottom: 32px;
+    padding-top: 15px;
+}
+
+.posts-cards{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.posts-card{
+    width: 418px;
+    height: 295px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 4px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: start;
+    justify-content: center;
+    color: #21243D;
+}
+
+.posts-card h3{
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.posts-card h6{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.posts-text{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.posts-text h4 {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.posts-text p{
+    color: #00A8CC;
+}
+
+
+/* WORKS JS */
+
+.works-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.works-card{
+    width: 870px;
+    display: flex;
+    color: #21243D;
+}
+
+.works-card-text{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    text-align: left;
+    margin-left: 25px;
+}
+
+.works-card-text h4{
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.card-text{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.card-text h6{
+    width: 62px;
+    height: 25px;
+    background-color: #21243D;
+    border-radius: 16px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.card-text p{
+    font-size: 20px;
+    color: #8695A4;
+}
+
+.line{
+    width: 858px;
+    height: 1px;
+    background-color: #E0E0E0;
+}
+
+/* FOOTER JS */
+.footer-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 80px;
+    color: #21243D;
+    padding: 50px;
+}
+.footer-section p{
+    font-size: 14px;
+}
+
+.logos{
+    display: flex;
+    justify-content: center;
+    gap: 33px;
+}
